@@ -2,7 +2,7 @@ Class Diagram:
 
 This represents the class diagram, representing the Objects of the Netflix Subscription System.
 
-![](https://github.com/sowjiashok/ServicePlanPriceChange/blob/master/Screen%20Shot%202018-11-25%20at%2012.23.30%20AM.png)
+![](https://github.com/sowjiashok/ServicePlanPriceChange/blob/master/images/class-diagram.png)
 
 1. The Customer object, contains data about the Customer and the Country code shows which country the customer belongs to.
 2. The Service Plan, contains details on Service ID and Service Plan.
